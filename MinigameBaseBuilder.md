@@ -7,7 +7,7 @@ The prefab contains the given class that derives from `Minigame`.
 As the name suggests, `SetName()` will set the name of the minigame prefab.
 
 ### SetTitle(string, string)
-Will set the Title and description localization keys that the minigame will use for the intro, Unnecessary if the SkipsTitle() is set.
+Will set the Title and description localization keys that the minigame will use for the intro, Unnecessary if the [SkipsTitle()](https://github.com/Angry-Jhonny/ThumblysFieldTripsAPI/wiki/MinigameBaseBuilder--#skipstitle) is set.
 
 ### SetEnum(string/MinigameName)
 The Enum is used for when the minigame will store his high score data.
